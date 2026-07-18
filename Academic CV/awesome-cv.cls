@@ -731,18 +731,20 @@
 % Define an environment for cvpeerreview
 \newenvironment{cvpeerreview}{%
   \vspace{\acvSectionContentTopSkip}
-  \vspace{-4mm}
-  \begin{multicols}{2}
-    \setlength\tabcolsep{0pt}
+  \vspace{-2mm}
+  \begin{center}
+    \setlength\tabcolsep{5pt}
     \setlength{\extrarowheight}{0pt}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} L{0.47\textwidth} L{0.47\textwidth}}
 }{
-  \end{multicols}
+    \end{tabular*}
+  \end{center}
 }
 
-% Define a line of cv information(peer review)
-% Usage: \cvpeerreview{<title>}
-\newcommand*{\cvpeerreviewentry}[1]{%
-  \honorawardnamestyle{#1} \vspace{-10mm}\\
+% Define a line of cv information(peer review) - two journals per row
+% Usage: \cvpeerreviewentry{<left journal>}{<right journal, or blank>}
+\newcommand*{\cvpeerreviewentry}[2]{%
+  \honorawardnamestyle{#1} & \honorawardnamestyle{#2} \\
 }
 
 %-----------Abhilesh was here ------------

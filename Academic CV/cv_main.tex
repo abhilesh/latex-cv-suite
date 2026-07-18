@@ -24,7 +24,10 @@
 \documentclass[11pt, a4paper]{awesome-cv}
 
 % Configure page margins with geometry
-\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+\geometry{left=1.4cm, top=1.3cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Only break a page if a section can't fit its heading + first entry
+\usepackage{needspace}
 
 % Specify the location of the included fonts
 \fontdir[fonts/]
@@ -99,16 +102,16 @@
 \input{cv/summary.tex}
 %\input{cv/skills.tex}
 \input{cv/publications.tex}
-\pagebreak
+\needspace{10\baselineskip}
 \input{cv/experience}
-\pagebreak
+\needspace{5\baselineskip}
 \input{cv/honors.tex}
 \input{cv/presentations.tex}
 \input{cv/outreach.tex}
 \input{cv/teaching.tex}
+\needspace{6\baselineskip}
 \input{cv/service.tex}
 \input{cv/peer_review.tex}
-\pagebreak
 \input{cv/memberships.tex}
 %\input{cv/references.tex}
 

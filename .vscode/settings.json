@@ -2,7 +2,7 @@
     "latex-workshop.latex.outDir": "",
     "latex-workshop.synctex.afterBuild.enabled": true,
     "latex-workshop.view.pdf.viewer": "tab",
-    "latex-workshop.docker.enabled": true,
+    "latex-workshop.docker.enabled": false,
     "latex-workshop.latex.autoBuild.run": "onFileChange",
     "latex-workshop.latex.recipes": [
         {
