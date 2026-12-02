@@ -33,6 +33,34 @@ This repository includes a [Dev Container](https://code.visualstudio.com/docs/re
     ```
     - This will generate a PDF file (cv_main.pdf) in the same directory.
 
+## Trinity College Postdoctoral Society CV
+
+The separate two-page A4 academic CV is built from `Academic CV/cv_trinity.tex`
+and the shortened sections in `Academic CV/cv/trinity/`. It shares the existing
+Awesome-CV class, fonts and entry-formatting macros; `cv_main.tex` remains
+the full academic CV. Section spacing is configured in `cv_trinity.tex`.
+
+Build with XeLaTeX from the academic CV directory:
+
+```sh
+cd "Academic CV"
+xelatex -interaction=nonstopmode -halt-on-error cv_trinity.tex
+xelatex -interaction=nonstopmode -halt-on-error cv_trinity.tex
+pdfinfo cv_trinity.pdf  # Expect 2 pages, 595.28 x 841.89 pts (A4).
+```
+
+All seven journal publications are retained, with full author lists and
+equal-contribution markers, alongside two 2026 bioRxiv preprints:
+[Carrodus et al.](https://doi.org/10.64898/2026.09.08.750057) and
+[Petridi et al.](https://doi.org/10.64898/2026.08.27.747448).
+Recheck pagination after updating the section files.
+
+The sections cover Research & Wider Interests, Academic Appointments, Education,
+Publications, Honours & Awards, Professional Service, Peer Review,
+Outreach & Community Engagement, and Teaching. Project-level experience is
+consolidated into three appointments. Conference presentations, memberships,
+references and the standalone web-server listing are omitted.
+
 # Examples
 
 | Curriculum vitae Style 1 |

@@ -1,0 +1,43 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Two-page CV for the Trinity College Postdoctoral Society.
+% Derived from cv_main.tex; the full CV and shared class remain unchanged.
+\documentclass[11pt,a4paper]{awesome-cv}
+
+\geometry{left=1.4cm,top=1.3cm,right=1.4cm,bottom=1.8cm,footskip=.5cm}
+\usepackage{needspace}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\renewcommand{\acvSectionTopSkip}{1.5mm}
+\renewcommand{\acvSectionContentTopSkip}{1mm}
+
+% Reuse the original class entry structures, fonts, lists, tables and header.
+% Section spacing is configured above for the two-page version.
+
+\name{Abhilesh}{Dhawanjewar}
+\position{Bioinformatician\enskip\cdotp\enskip{\href{https://www.mrc-mbu.cam.ac.uk/}{MRC Mitochondrial Biology Unit}}\enskip\cdotp\enskip{\href{https://www.cam.ac.uk/}{University of Cambridge}}}
+\email{ad2347@cam.ac.uk}
+\homepage{abhilesh.github.io}
+\github{abhilesh}
+\hypersetup{
+  pdftitle={Abhilesh Dhawanjewar -- Academic CV},
+  pdfauthor={Abhilesh Dhawanjewar},
+  pdfsubject={Trinity College Postdoctoral Society application}
+}
+
+\begin{document}
+\makecvheader
+\makecvfooter{}{Abhilesh Dhawanjewar~~~·~~~Curriculum Vitae}{\thepage}
+
+\input{cv/trinity/interests.tex}
+\input{cv/trinity/experience.tex}
+\input{cv/trinity/education.tex}
+\input{cv/trinity/publications.tex}
+\input{cv/trinity/honors.tex}
+\input{cv/trinity/service.tex}
+\input{cv/trinity/peer_review.tex}
+\input{cv/trinity/outreach.tex}
+\input{cv/trinity/teaching.tex}
+\end{document}
